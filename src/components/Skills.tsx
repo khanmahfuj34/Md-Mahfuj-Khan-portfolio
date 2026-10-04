@@ -85,7 +85,7 @@ export const Skills: React.FC = () => {
   return (
     <section
       id="skills"
-      className="relative bg-slate-50/50 py-20 transition-colors duration-300 dark:bg-gray-900/40"
+      className="relative bg-slate-50/50 pt-6 md:pt-8 pb-20 transition-colors duration-300 dark:bg-gray-900/40"
     >
       <div className="absolute left-0 bottom-0 h-64 w-64 rounded-full bg-blue-500/5 blur-[100px] pointer-events-none" />
 

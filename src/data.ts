@@ -56,8 +56,8 @@ export const PERSONAL_INFO = {
   github: "https://github.com/khanmahfuj34",
   linkedin: "https://www.linkedin.com/in/md-mahfuj-al-hossain-khan-377835349",
   twitter: "https://x.com/mkmahfujkhan",
-  aboutShort: "I am a Computer Science and Engineering student at Daffodil International University and a passionate Full Stack Developer focused on building scalable, user-centric web applications.",
-  aboutDetailed: "I am a Computer Science and Engineering student at Daffodil International University and a passionate Full Stack Developer focused on building scalable, user-centric web applications. My expertise includes React, Next.js, TypeScript, Node.js, Express.js, MongoDB, PostgreSQL, Prisma, Firebase, and modern frontend technologies. I enjoy solving real-world problems through software engineering and continuously improving my technical and problem-solving skills. Currently, I am seeking an internship opportunity where I can contribute to meaningful products while learning from experienced engineers and growing into a senior software developer."
+  aboutShort: "I am a Full Stack Developer with a B.Sc. in Computer Science & Engineering from Daffodil International University, currently working as a Software Engineer Intern at SoftBD Ltd.",
+  aboutDetailed: "I am a Full Stack Developer with a B.Sc. in Computer Science & Engineering from Daffodil International University. I am currently working as a Software Engineer Intern at SoftBD Ltd., where I am gaining hands-on experience in professional software development and working with real-world engineering practices. My technical expertise includes React, Next.js, TypeScript, Node.js, Express.js, PostgreSQL, MongoDB, Prisma, Firebase, and modern frontend technologies. Through academic, personal, and professional projects, I have developed experience in building responsive web applications, REST APIs, authentication systems, database-driven applications, dashboards, and scalable full-stack solutions. I enjoy solving real-world problems through clean, maintainable code and continuously improving my development, problem-solving, and software engineering skills."
 };
 
 export const PROJECTS: Project[] = [
@@ -146,10 +146,10 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 export const EDUCATION: EducationEntry[] = [
   {
     id: "cse",
-    degree: "B.Sc. in Computer Science and Engineering",
+    degree: "B.Sc. in Computer Science & Engineering",
     institution: "Daffodil International University",
-    period: "2022 - Present",
-    description: "Acquiring core knowledge of data structures, algorithms, relational database architectures, compilers, artificial intelligence modules, and software design principles.",
+    period: "2022 - 2026",
+    description: "Completed core foundations in data structures, algorithms, relational databases, compilers, artificial intelligence, and software design principles, with hands-on experience building responsive web applications, REST APIs, authentication systems, database-driven applications, dashboards, and scalable full-stack solutions.",
     achievements: [
       "Active Programming Contest Participant (DIU Unlock the Algorithm and DIU Take Off).",
       "Core Member of Students Robotics Club, organizing and participating in technical exhibitions."

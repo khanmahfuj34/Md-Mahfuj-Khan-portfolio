@@ -24,7 +24,7 @@ export const Hero: React.FC<HeroProps> = ({ activeSection = "hero" }) => {
   const [stars, setStars] = useState<{ x: number; y: number; size: number; delay: number }[]>([]);
 
   // Typing effect
-  const words = ["Full Stack Developer", "CSE Undergrad", "Problem Solver", "React Enthusiast"];
+  const words = ["Full Stack Developer", "Software Engineer Intern", "Problem Solver", "React Enthusiast"];
   const [wordIndex, setWordIndex] = useState(0);
   const [currentText, setCurrentText] = useState("");
   const [isDeleting, setIsDeleting] = useState(false);
@@ -179,7 +179,7 @@ export const Hero: React.FC<HeroProps> = ({ activeSection = "hero" }) => {
             <div className="inline-flex mx-auto lg:mx-0 w-fit items-center gap-2 rounded-full border border-purple-200 dark:border-purple-500/25 bg-purple-50/80 dark:bg-purple-500/10 px-4 py-1.5 backdrop-blur-sm">
               <Sparkles size={12} className="text-purple-600 dark:text-purple-400 animate-pulse" />
               <span className="text-xs font-semibold text-purple-700 dark:text-purple-300 tracking-wide">
-                Internship Ready · Open for Opportunities
+                Software Engineer Intern @ SoftBD Ltd.
               </span>
             </div>
 
@@ -329,8 +329,8 @@ export const Hero: React.FC<HeroProps> = ({ activeSection = "hero" }) => {
                   <Sparkles size={15} className="animate-pulse" />
                 </div>
                 <div>
-                  <div className="text-xs font-bold text-slate-900 dark:text-white leading-none">Fresher</div>
-                  <div className="text-[9px] text-slate-650 dark:text-gray-400 font-semibold mt-0.5">Enthusiastic Learner</div>
+                  <div className="text-xs font-bold text-slate-900 dark:text-white leading-none">SoftBD Ltd.</div>
+                  <div className="text-[9px] text-slate-650 dark:text-gray-400 font-semibold mt-0.5">Software Engineer Intern</div>
                 </div>
               </div>
 
