@@ -74,13 +74,13 @@ function PortfolioContent() {
   }, []);
 
   return (
-    <div className="relative min-h-screen overflow-x-hidden text-[#1C130D] transition-colors duration-500 dark:text-[#F5EDE5] bg-[#FAF6F0] dark:bg-[#160F0C]">
+    <div className="relative min-h-screen overflow-x-hidden text-slate-900 transition-colors duration-500 dark:text-gray-100 bg-[#F8FAFC] dark:bg-[#080014]">
       {/* ── Global Background Stars ── */}
       <div className="pointer-events-none fixed inset-0 overflow-hidden z-0">
         {Array.from({ length: 60 }).map((_, i) => (
           <div
             key={i}
-            className="star-twinkle absolute rounded-full bg-[#C4512D]/20 dark:bg-amber-100/60"
+            className="star-twinkle absolute rounded-full bg-blue-500/20 dark:bg-white"
             style={{
               left: `${Math.random() * 100}%`,
               top: `${Math.random() * 100}%`,
@@ -104,14 +104,14 @@ function PortfolioContent() {
               className="group relative flex items-center justify-end cursor-pointer"
               aria-label={`Go to ${sec.label}`}
             >
-              <span className="mr-3 scale-0 rounded-full bg-white dark:bg-[#211610]/95 border border-[#EAE0D5] dark:border-[#3D2C22] px-2.5 py-1 text-[9px] font-bold text-[#6B5E53] dark:text-[#F5EDE5] opacity-0 transition-all duration-200 group-hover:scale-100 group-hover:opacity-100 shadow-md backdrop-blur-sm whitespace-nowrap">
+              <span className="mr-3 scale-0 rounded-full bg-white dark:bg-[#0e0a24]/90 border border-gray-200 dark:border-[#2b2164]/60 px-2.5 py-1 text-[9px] font-bold text-gray-650 dark:text-gray-300 opacity-0 transition-all duration-200 group-hover:scale-100 group-hover:opacity-100 shadow-md backdrop-blur-sm whitespace-nowrap">
                 {sec.label}
               </span>
               <span
                 className={`block rounded-full transition-all duration-300 ${
                   activeSection === sec.id
-                    ? "h-3 w-3 bg-[#C4512D] dark:bg-[#C4512D] ring-4 ring-[#C4512D]/25 dark:ring-[#D99A32]/30"
-                    : "h-2 w-2 bg-[#D6C8B8] dark:bg-white/20 hover:bg-[#C4512D]/60 dark:hover:bg-[#D99A32]/60 hover:scale-125"
+                    ? "h-3 w-3 bg-blue-600 dark:bg-purple-500 ring-4 ring-blue-500/25 dark:ring-purple-500/25"
+                    : "h-2 w-2 bg-gray-300 dark:bg-white/25 hover:bg-gray-400 dark:hover:bg-white/60 hover:scale-125"
                 }`}
               />
             </button>

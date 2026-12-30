@@ -38,27 +38,27 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="border-t border-[#EAE0D5] bg-white py-12 transition-colors duration-300 dark:border-[#332219] dark:bg-[#160F0C]">
+    <footer className="border-t border-gray-150 bg-white py-12 transition-colors duration-300 dark:border-gray-900 dark:bg-gray-950">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col items-center justify-between gap-6 sm:flex-row">
           
           {/* Logo element */}
-          <div className="flex items-center space-x-2 font-display text-base font-bold text-[#1C130D] dark:text-[#F5EDE5]">
-            <div className="flex h-7 w-7 items-center justify-center rounded bg-[#C4512D] font-mono text-xs text-white">
+          <div className="flex items-center space-x-2 font-display text-base font-bold text-gray-900 dark:text-white">
+            <div className="flex h-7 w-7 items-center justify-center rounded bg-blue-600 font-mono text-xs text-white">
               <Terminal size={12} />
             </div>
             <span>
-              mahfuj<span className="text-[#C4512D] dark:text-[#D99A32]">.dev</span>
+              mahfuj<span className="text-blue-600 dark:text-blue-400">.dev</span>
             </span>
           </div>
 
           {/* Quick links */}
-          <nav className="flex flex-wrap justify-center gap-x-4 gap-y-2 text-xs font-semibold text-[#6B5E53] dark:text-[#A99A8E]">
+          <nav className="flex flex-wrap justify-center gap-x-4 gap-y-2 text-xs font-semibold text-gray-500 dark:text-gray-400">
             {navItems.map((item) => (
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
-                className="hover:text-[#C4512D] dark:hover:text-[#D99A32] transition-colors cursor-pointer"
+                className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors cursor-pointer"
               >
                 {item.label}
               </button>
@@ -68,7 +68,7 @@ export const Footer: React.FC = () => {
           {/* Scroll to Top */}
           <button
             onClick={scrollToTop}
-            className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#EAE0D5] bg-white text-[#6B5E53] shadow-sm hover:bg-[#FDF1EB] hover:text-[#C4512D] dark:border-[#332219] dark:bg-[#211610] dark:text-[#A99A8E] dark:hover:bg-[#2A1D16] dark:hover:text-[#D99A32] transition-colors cursor-pointer"
+            className="flex h-9 w-9 items-center justify-center rounded-lg border border-gray-200 bg-white text-gray-500 shadow-sm hover:bg-gray-50 dark:border-gray-800 dark:bg-gray-900 dark:text-gray-400 dark:hover:bg-gray-800 transition-colors"
             aria-label="Scroll back top"
           >
             <ArrowUp size={15} />
@@ -77,10 +77,10 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* License and credit lines */}
-        <div className="mt-8 border-t border-[#EAE0D5] pt-6 text-center text-[11px] text-[#6B5E53] dark:border-[#332219] dark:text-[#A99A8E] flex flex-col sm:flex-row sm:justify-between gap-4">
+        <div className="mt-8 border-t border-gray-100 pt-6 text-center text-[11px] text-slate-500 dark:border-gray-900 dark:text-gray-500 flex flex-col sm:flex-row sm:justify-between gap-4">
           <p>© {new Date().getFullYear()} Md Mahfuj Al Hossain Khan. All rights secured internationally.</p>
           <p className="flex items-center justify-center gap-1">
-            Engineered with <Heart size={10} className="text-[#C4512D] dark:text-[#D99A32] animate-pulse" /> using Next-gen TypeScript and React Ecosystems.
+            Engineered with <Heart size={10} className="text-red-500 animate-pulse" /> using Next-gen TypeScript and React Ecosystems.
           </p>
         </div>
 
