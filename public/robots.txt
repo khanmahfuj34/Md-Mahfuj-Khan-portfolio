@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mdmahfujkhan.pages.dev/sitemap.xml
