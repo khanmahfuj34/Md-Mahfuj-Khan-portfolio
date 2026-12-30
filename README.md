@@ -1,20 +1,42 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Md Mahfuj Al Hossain Khan — Developer Portfolio
 
-# Run and deploy your AI Studio app
+Official developer portfolio of **Md Mahfuj Al Hossain Khan** (**Md Mahfuj Khan**), Full Stack Developer & Software Engineer Intern at **SoftBD Ltd.**, B.Sc. in Computer Science & Engineering from Daffodil International University.
 
-This contains everything you need to run your app locally.
+🌐 **Live Portfolio:** [https://mdmahfujkhan.pages.dev](https://mdmahfujkhan.pages.dev)
 
-View your app in AI Studio: https://ai.studio/apps/c39df0a6-546c-46d2-8ce6-057a3a976337
+---
+
+## Tech Stack
+
+- **Frontend:** React, TypeScript, Tailwind CSS, Framer Motion (`motion`), Lucide Icons
+- **Build & Tooling:** Vite
+- **Integrations:** GitHub API (Live Codebase Showcase), EmailJS (Contact Form)
+- **Deployment:** Cloudflare Pages (Auto-deploy from `main`)
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
+**Prerequisites:** Node.js (v18+)
 
+```bash
+npm install
+npm run dev
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Create a `.env` file with your keys (see `.env.example`) for EmailJS contact form and GitHub pinned repositories.
+
+## Build for Production
+
+```bash
+npm run lint
+npm run build
+```
+
+---
+
+## Author
+
+**Md Mahfuj Al Hossain Khan (Md Mahfuj Khan)**
+- 🌐 Portfolio: [https://mdmahfujkhan.pages.dev](https://mdmahfujkhan.pages.dev)
+- 💼 LinkedIn: [Md Mahfuj Al Hossain Khan](https://www.linkedin.com/in/md-mahfuj-al-hossain-khan-377835349)
+- 🐙 GitHub: [@khanmahfuj34](https://github.com/khanmahfuj34)
+- 🐦 X (Twitter): [@mkmahfujkhan](https://x.com/mkmahfujkhan)
