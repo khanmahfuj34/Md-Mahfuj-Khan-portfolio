@@ -90,7 +90,7 @@ export const PROJECTS: Project[] = [
       { label: "Delivery Tracking Latency", value: "<150ms" },
       { label: "Role Authority Layers", value: "3 Roles" }
     ],
-    accentColor: "from-blue-600 to-cyan-500"
+    accentColor: "from-[#C4512D] to-[#D99A32]"
   },
 
 ];

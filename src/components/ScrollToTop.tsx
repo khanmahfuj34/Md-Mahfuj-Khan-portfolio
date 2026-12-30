@@ -41,15 +41,15 @@ export const ScrollToTop: React.FC = () => {
           whileHover={{ scale: 1.08, y: -2 }}
           whileTap={{ scale: 0.95 }}
           onClick={scrollToTop}
-          className="fixed bottom-6 right-6 z-50 flex h-12 w-12 items-center justify-center rounded-full bg-white/85 border border-slate-200/80 shadow-[0_8px_30px_rgb(0,0,0,0.06)] backdrop-blur-md outline-none cursor-pointer transition-colors duration-300 dark:bg-[#0c0824]/85 dark:border-[#2b2164]/60 dark:shadow-[0_8px_30px_rgb(0,0,0,0.4)]"
+          className="fixed bottom-6 right-6 z-50 flex h-12 w-12 items-center justify-center rounded-full bg-white/85 border border-[#EAE0D5] shadow-[0_8px_30px_rgb(0,0,0,0.06)] backdrop-blur-md outline-none cursor-pointer transition-colors duration-300 dark:bg-[#211610]/90 dark:border-[#3D2C22] dark:shadow-[0_8px_30px_rgb(0,0,0,0.5)]"
           aria-label="Back to top"
         >
           {/* Circular Progress Ring SVG */}
           <svg className="absolute inset-0 h-full w-full pointer-events-none" viewBox="0 0 48 48">
             <defs>
               <linearGradient id="scrollProgressGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stopColor="#a855f7" /> {/* Purple */}
-                <stop offset="100%" stopColor="#3b82f6" /> {/* Blue */}
+                <stop offset="0%" stopColor="#C4512D" /> {/* Warm Burnt Orange */}
+                <stop offset="100%" stopColor="#D99A32" /> {/* Golden Amber */}
               </linearGradient>
             </defs>
             {/* Track Ring */}
@@ -80,7 +80,7 @@ export const ScrollToTop: React.FC = () => {
           {/* Upward Arrow Icon */}
           <ArrowUp
             size={18}
-            className="text-purple-600 dark:text-purple-400 transition-colors"
+            className="text-[#C4512D] dark:text-[#D99A32] transition-colors"
           />
         </motion.button>
       )}
